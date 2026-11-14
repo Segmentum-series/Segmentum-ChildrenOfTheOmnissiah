@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PhosphorFire")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5e893ca4bc46764e87540b0c2ac331944f60f064")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a9bc3d9b78ca24c2c633bd3bb9a2d6a9f38f0230")]
 [assembly: System.Reflection.AssemblyProductAttribute("PhosphorFire")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PhosphorFire")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
