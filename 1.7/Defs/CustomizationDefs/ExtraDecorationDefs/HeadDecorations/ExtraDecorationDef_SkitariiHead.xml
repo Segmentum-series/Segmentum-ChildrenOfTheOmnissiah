@@ -642,17 +642,12 @@
 		 
 		<colorAmount>2</colorAmount>
 		<useParentColourAsDefault>true</useParentColourAsDefault>
-
-		<pawnStatOffsets>
-           <AimingDelayFactor>-0.50</AimingDelayFactor>
-        </pawnStatOffsets>
         <pawnStatFactors>
             <MeleeHitChance>1.15</MeleeHitChance>
 			<IncomingDamageFactor>.98</IncomingDamageFactor>
         </pawnStatFactors>
 		<cost>
-            <Seg_Adamantium>30</Seg_Adamantium>
-            <ComponentSpacer>1</ComponentSpacer>
+            <Seg_Adamantium>5</Seg_Adamantium>
         </cost>
 
 		<shaderType>BEWH_CutoutThreeColor</shaderType>
