@@ -6,7 +6,7 @@
 		<defName>Seg_COTO_Skorpius_Blueprint</defName>
 		<label>Skorpius</label>
 		<description>The Skorpius is a repulsor vehicle which can serve as an armoured transport or a fast battle tank mounting a variety of deadly weaponry.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; SERVITOR-PILOTED\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
-		<designationCategory>VF_Vehicles</designationCategory>
+		<designationCategory>BEWH_RimDarkCategory</designationCategory>
 		<graphicData>
 			<texPath>Things/Vehicles/Skorpius/Seg_COTO_Skorpius_Main</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -24,7 +24,7 @@
 		</researchPrerequisites>
 		<costList>
 			<Steel>400</Steel>
-			<Seg_Ceramite>50</Seg_Ceramite>
+			<Seg_Ceramite>30</Seg_Ceramite>
 			<ComponentIndustrial>16</ComponentIndustrial>
 			<Brain>1</Brain>
 			<ComponentSpacer>2</ComponentSpacer>
@@ -110,7 +110,7 @@
 						<li>Movement</li>
 					</handlingTypes>
 				</li>
-				
+
 				<li>
 					<key>passenger1</key>
 					<label>Passenger 1</label>
@@ -137,7 +137,7 @@
 						<drawOffsetSouth>(1.25,0,-.8)</drawOffsetSouth>
 					</pawnRenderer>
 				</li>
-				
+
 				<li>
 					<key>passenger2</key>
 					<label>Passenger 2</label>
@@ -161,6 +161,7 @@
 						<drawOffsetWest>(-1.52,0,1.2)</drawOffsetWest>
 						<drawOffsetNorth>(1.25,0,1.5)</drawOffsetNorth>
 						<drawOffsetSouth>(-1.25,0,-.8)</drawOffsetSouth>
+
 					</pawnRenderer>
 				</li>
 				<li>
@@ -307,7 +308,7 @@
 		<components>
 			<li>
 				<key>Engine</key>
-				<label>engine</label>
+				<label>Engine</label>
 				<health>150</health>
 				<priorityStatEfficiency>true</priorityStatEfficiency>
 				<depth>Internal</depth>
@@ -330,7 +331,7 @@
 			</li>
 			<li>
 				<key>AmmoRack</key>
-				<label>ammo rack</label>
+				<label>Ammo Rack</label>
 				<health>50</health>
 				<depth>Internal</depth>
 				<reactors>

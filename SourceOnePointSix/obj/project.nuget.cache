@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "dJ8Awhj/LNs=",
+  "dgSpecHash": "uinYpB+vGiQ=",
   "success": true,
-  "projectFilePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Segmentum-ChildrenOfTheOmnissiah\\SourceOnePointSix\\ForgeBannerStuff.csproj",
+  "projectFilePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Segmentum-ChildrenOfTheOmnissiah\\SourceOnePointSix\\PhosphorFire.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\fkeye\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
     "C:\\Users\\fkeye\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net481\\1.0.3\\microsoft.netframework.referenceassemblies.net481.1.0.3.nupkg.sha512"

@@ -420,9 +420,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Segmentum-ChildrenOfTheOmnissiah\\SourceOnePointSix\\ForgeBannerStuff.csproj",
-      "projectName": "ForgeBannerStuff",
-      "projectPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Segmentum-ChildrenOfTheOmnissiah\\SourceOnePointSix\\ForgeBannerStuff.csproj",
+      "projectUniqueName": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Segmentum-ChildrenOfTheOmnissiah\\SourceOnePointSix\\PhosphorFire.csproj",
+      "projectName": "PhosphorFire",
+      "projectPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Segmentum-ChildrenOfTheOmnissiah\\SourceOnePointSix\\PhosphorFire.csproj",
       "packagesPath": "C:\\Users\\fkeye\\.nuget\\packages\\",
       "outputPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Segmentum-ChildrenOfTheOmnissiah\\SourceOnePointSix\\obj\\",
       "projectStyle": "PackageReference",
