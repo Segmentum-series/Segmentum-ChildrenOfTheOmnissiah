@@ -336,7 +336,7 @@
 		<label>Belleros energy cannon</label>
 		<description>The Belleros energy cannon is a turret-mounted weapon that fires arcing projectiles of hyper-reactive gas - a superheated version of the gas powering the Skorpius' repulsor drives. The projectiles explode on impact in a large spectroscopic energy blast.</description>
 		<turretType>Rotatable</turretType>
-		<shotSound>Shot_TurretSniper</shotSound>
+		<shotSound>Seg_BellerosSound</shotSound>
 		<projectile>Seg_COTO_EnergyCannonShot</projectile>
 		<reloadTimer>12.0</reloadTimer>
 		<warmUpTimer>4.0</warmUpTimer>

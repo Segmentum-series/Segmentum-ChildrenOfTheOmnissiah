@@ -248,4 +248,21 @@
 			</li>
 		</subSounds>
 	</SoundDef>
+	<SoundDef>
+		<defName>Seg_BellerosSound</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Clip">
+                <clipPath>Seg_CRV_Belleros</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>3~300</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+
 </Defs>
