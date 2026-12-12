@@ -251,7 +251,7 @@
 
 	<!-- Vehicle weapon sounds -->
 	<SoundDef>
-		<defName>Seg_COTO_Shot_HeavyStubber</defName>  
+		<defName>Seg_COTO_StubberSound</defName>  
 		<context>MapOnly</context>  
 		<maxSimultaneous>1</maxSimultaneous>  
 		<subSounds>

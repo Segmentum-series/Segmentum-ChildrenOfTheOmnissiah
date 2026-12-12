@@ -5,7 +5,7 @@
 		<label>Cognis heavy stubbers</label>
 		<description>A twin-linked heavy stubber turret, designed to lay down a withering barrage of solid shot. It does so with high accuracy like all cognis weaponry, thanks to the awakened machine spirit housed within, and does not require crew to operate.</description>
 		<turretType>Rotatable</turretType>
-		<shotSound>Seg_COTO_Shot_HeavyStubber</shotSound>
+		<shotSound>Seg_COTO_StubberSound</shotSound>
 		<projectile>Seg_COTO_StubShot</projectile>
 		<reloadTimer>4.0</reloadTimer>
 		<warmUpTimer>1.5</warmUpTimer>
@@ -78,7 +78,7 @@
 		<label>sponson heavy stubber</label>
 		<description>A sponson-mounted heavy stubber which can rapidly fire solid shot to one side of the vehicle.</description>
 		<turretType>Rotatable</turretType>
-		<shotSound>Seg_COTO_Shot_HeavyStubber</shotSound>
+		<shotSound>Seg_COTO_StubberSound</shotSound>
 		<projectile>Seg_COTO_StubShot</projectile>
 		<reloadTimer>4.0</reloadTimer>
 		<warmUpTimer>2.0</warmUpTimer>
@@ -151,7 +151,7 @@
 		<label>sponson heavy stubber</label>
 		<description>A sponson-mounted heavy stubber which can rapidly fire solid shot to one side of the vehicle.</description>
 		<turretType>Rotatable</turretType>
-		<shotSound>Seg_COTO_Shot_HeavyStubber</shotSound>
+		<shotSound>Seg_COTO_StubberSound</shotSound>
 		<projectile>Seg_COTO_StubShot</projectile>
 		<reloadTimer>4.0</reloadTimer>
 		<warmUpTimer>2.0</warmUpTimer>
