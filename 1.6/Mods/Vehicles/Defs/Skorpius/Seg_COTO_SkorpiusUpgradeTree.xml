@@ -35,7 +35,7 @@
 							<shaderType>CutoutComplexPattern</shaderType>
 						</graphicData>
 					</li>
-					<li>
+					<!--<li>
 						<graphicData>
 							<texPath>Things/Vehicles/Skorpius/TransportBay/Seg_COTO_Skorpius_TransportBay_A_SecondLayer</texPath>
 							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
@@ -54,7 +54,7 @@
 							<layer>1</layer>
 							<shaderType>CutoutComplexPattern</shaderType>
 						</graphicData>
-					</li>
+					</li> -->
 				</graphicOverlays>
 
 				<upgrades>
@@ -117,7 +117,7 @@
 							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
 							<drawOffsetEast>(1.5,0,-1.25)</drawOffsetEast>
 
-							<!-- <drawOffsetWest>(-1.5,0,2)</drawOffsetWest> -->
+							<drawOffsetWest>(-1.5,0,2)</drawOffsetWest>
 							<drawSize>(10, 10)</drawSize>
 
 							<layer>119</layer>
@@ -131,7 +131,7 @@
 							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
 							<drawOffsetEast>(1.5,0,2)</drawOffsetEast>
 							
-							<!-- <drawOffsetWest>(-1.5,0,-1.25)</drawOffsetWest> -->
+							<drawOffsetWest>(-1.5,0,-1.25)</drawOffsetWest>
 							<drawSize>(10, 10)</drawSize>
 
 							<layer>120</layer>

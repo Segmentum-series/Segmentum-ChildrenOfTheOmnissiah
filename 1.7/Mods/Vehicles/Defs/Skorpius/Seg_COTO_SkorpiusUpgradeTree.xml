@@ -116,8 +116,6 @@
 							<texPath>Things/Vehicles/Skorpius/Turrets_Sponsons/Seg_COTO_Skorpius_Sponson_Cover1</texPath>
 							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
 							<drawOffsetEast>(1.5,0,-1.25)</drawOffsetEast>
-
-							<!-- <drawOffsetWest>(-1.5,0,2)</drawOffsetWest> -->
 							<drawSize>(10, 10)</drawSize>
 
 							<layer>119</layer>
@@ -130,11 +128,9 @@
 							<texPath>Things/Vehicles/Skorpius/Turrets_Sponsons/Seg_COTO_Skorpius_Sponson_Cover2</texPath>
 							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
 							<drawOffsetEast>(1.5,0,2)</drawOffsetEast>
-							
-							<!-- <drawOffsetWest>(-1.5,0,-1.25)</drawOffsetWest> -->
 							<drawSize>(10, 10)</drawSize>
 
-							<layer>120</layer>
+							<layer>0</layer>
 							<shaderType>CutoutComplexPattern</shaderType>
 						</graphicData>
 					</li>
