@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ForgeBannerStuff")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+682b63d38610422369b73dffc1b04f44d0106516")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c64fa431a86fc41c805b295a5b487b12d71e239b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ForgeBannerStuff")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ForgeBannerStuff")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
