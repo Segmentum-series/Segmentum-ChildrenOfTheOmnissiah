@@ -132,12 +132,7 @@
 			</li>
 		</comps>
 		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
+			
 			<li Class="taranchuk_apparelgraphics.ApparelExtension">
 				<hideBody>False</hideBody>
 				<femaleBody>Male</femaleBody>
@@ -221,12 +216,7 @@
 			</li>
 		</comps>
 		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
+			
 		</modExtensions>
 	</ThingDef>
 
@@ -304,12 +294,7 @@
 			</li>
 		</comps>
 		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
+			
 		</modExtensions>
 	</ThingDef>
 
