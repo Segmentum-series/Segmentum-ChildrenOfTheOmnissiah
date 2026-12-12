@@ -74,7 +74,7 @@
 			<li>
 				<start>IgnitionOn</start>
 				<stop>IgnitionOff</stop>
-				<value>GW_VoG_HeavySound</value>
+				
 			</li>
 		</soundSustainersOnEvent>
 		

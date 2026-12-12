@@ -119,14 +119,6 @@
 				<decorativeType>Head</decorativeType>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
 	</ThingDef>
 
 	<!-- Biologis hood -->
@@ -202,14 +194,6 @@
 				<decorativeType>Head</decorativeType>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
 	</ThingDef>
 
 	<!-- Explorator hood -->
@@ -281,14 +265,6 @@
 				<decorativeType>Head</decorativeType>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
 	</ThingDef>
 
 
@@ -407,15 +383,6 @@
 				<displayGizmoWhileDrafted>true</displayGizmoWhileDrafted>
 			</li>
 		</comps>
-
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
 	</ThingDef>
 
 	<!-- Explorator robe -->
@@ -530,14 +497,6 @@
 				<displayGizmoWhileDrafted>true</displayGizmoWhileDrafted>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
 	</ThingDef>
 
 	<!-- Fabricator robe -->
@@ -657,15 +616,6 @@
 				<displayGizmoWhileDrafted>true</displayGizmoWhileDrafted>
 			</li>
 		</comps>
-
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
 	</ThingDef>
 
 
@@ -741,14 +691,6 @@
 				<decorativeType>Body</decorativeType>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
 	</ThingDef>
 
 	<!-- Biologis cassock -->
@@ -823,14 +765,7 @@
 				<decorativeType>Body</decorativeType>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
+
 	</ThingDef>
 
 	<!-- Fabricator cassock -->
@@ -908,12 +843,7 @@
 			</li>
 		</comps>
 		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
+	
 		</modExtensions>
 	</ThingDef>
 

@@ -203,7 +203,7 @@
 		<label> annihilator twin linked lascannons</label>
 		<description>Twin lascannon weapons mounted in the turret, designed to destroy heavily armored vehicles and fortified positions with precise, high-energy shots.</description>
 		<turretType>Rotatable</turretType>
-		<shotSound>GW_AM_Lascannon</shotSound>
+		<shotSound>Seg_COTO_GammaSound</shotSound>
 		<projectile>Seg_COTO_AnnihilatorLascannonShot</projectile>
 		<reloadTimer>4.0</reloadTimer>
 		<warmUpTimer>2.0</warmUpTimer>
@@ -315,7 +315,7 @@
 		<label> conversion beamer</label>
 		<description>Twin lascannon weapons mounted in the turret, designed to destroy heavily armored vehicles and fortified positions with precise, high-energy shots.</description>
 		<turretType>Rotatable</turretType>
-		<shotSound>GW_AM_Lascannon</shotSound>
+		<shotSound>Seg_COTO_GammaSound</shotSound>
 		<projectile>Seg_COTO_ConversionBeamerShot</projectile>
 		<reloadTimer>4.0</reloadTimer>
 		<warmUpTimer>2.0</warmUpTimer>
@@ -484,7 +484,7 @@
 		<label> heavy arc turret</label>
 		<description>Twin lascannon weapons mounted in the turret, designed to destroy heavily armored vehicles and fortified positions with precise, high-energy shots.</description>
 		<turretType>Rotatable</turretType>
-		<shotSound>GW_AM_Lascannon</shotSound>
+		<shotSound>Seg_COTO_GammaSound</shotSound>
 		<projectile>Seg_COTO_ArcRifleOverCharged_Beam</projectile>
 		<reloadTimer>2.0</reloadTimer>
 		<warmUpTimer>1.0</warmUpTimer>
