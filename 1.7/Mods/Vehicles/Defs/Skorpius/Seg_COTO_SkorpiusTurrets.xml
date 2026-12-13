@@ -136,7 +136,7 @@
 			<texPath>Things/Vehicles/Skorpius/Turrets_Sponsons/Seg_COTO_Skorpius_Sponson_Turret</texPath>
 			<graphicClass>Vehicles.Graphic_Turret</graphicClass>
 			<shaderType>CutoutComplexPattern</shaderType>
-			<drawSize>(4.2, 4.2)</drawSize>
+			<drawSize>(2.8, 2.8)</drawSize>
 		</graphicData>
 
 		<ammunition>
@@ -209,7 +209,7 @@
 			<texPath>Things/Vehicles/Skorpius/Turrets_Sponsons/Seg_COTO_Skorpius_Sponson_Turret</texPath>
 			<graphicClass>Vehicles.Graphic_Turret</graphicClass>
 			<shaderType>CutoutComplexPattern</shaderType>
-			<drawSize>(4.2, 4.2)</drawSize>
+			<drawSize>(3.4, 3.4)</drawSize>
 		</graphicData>
 		<ammunition>
 			<thingDefs>
