@@ -5,7 +5,7 @@
 			<li>
 				<key>TransportBayUpgrade</key>
 				<label>Skorpius Dunerider</label>
-				<description>The Skorpius Dunerider is the main transport vehicle for the Skitarii legions, able to transport a full squad of 10 Skitarii into the thick of battle at high-speed with its gravskimmer repulsor technology. It can be outfitted with light weaponry to provide combat support and defence.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +625kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Heavy Stubber)</description>
+				<description>The Skorpius Dunerider is the main transport vehicle for the Skitarii legions, able to transport a full squad of 10 Skitarii into the thick of battle at high speed with its gravskimmer repulsor technology. It can be outfitted with light weaponry to provide combat support and defence.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +625kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Heavy Stubber)</description>
 				<icon>UI/Seg_COTO_Skorpius_DunestriderIcon</icon>
 				<work>7500</work>
 				<gridCoordinate>(18, 12)</gridCoordinate>
@@ -99,7 +99,7 @@
 			<li>
 				<key>CombatBayUpgrade</key>
 				<label>Skorpius Disintegrator</label>
-				<description>The Skorpius Disintegrator is a fast battle tank used by the Skitarii legions powered by gravskimmer repulsor technology. It is designed to provide fire support for Skitarii infantry with a full suite of terrifying weaponry from the Dark Age of Technology, from advanced main cannons to missile launchers and cognis stubbers whose awakened machine spirits guide their aim and operation.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Passenger capacity:&lt;/color&gt; -8\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +775kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Ferrumite Cannon, Heavy Stubbers)</description>
+				<description>The Skorpius Disintegrator is a fast battle tank powered by gravskimmer repulsor technology. It is designed to provide fire support for Skitarii infantry with a full suite of terrifying weaponry from the Dark Age of Technology, from advanced main cannons to missile launchers and cognis stubbers guided by awakened machine spirits.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Passenger capacity:&lt;/color&gt; -8\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +775kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Ferrumite Cannon, Heavy Stubbers)</description>
 				<icon>UI/Seg_COTO_Skorpius_DisintegratorIcon</icon>
 				<work>7500</work>
 				<gridCoordinate>(24, 12)</gridCoordinate>
