@@ -541,7 +541,7 @@
 								</statModifiers>
 							</li>
 							<li>
-								<key>RearArmorPlating</key>
+								<key>BackArmorPlating</key>
 								<statModifiers>
 									<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
 									<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
@@ -670,7 +670,7 @@
 								</renderProperties>
 								<drawLayer>0</drawLayer>
 								<gizmoLabel>Disruptor missiles</gizmoLabel>
-								<angleRestricted/>
+								<angleRestricted>(300,60)</angleRestricted>
 								<aimPieOffset>(0, 0)</aimPieOffset>
 								<key>MissleBay</key>
 							</li>

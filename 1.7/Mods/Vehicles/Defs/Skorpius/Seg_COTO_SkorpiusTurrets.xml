@@ -430,7 +430,7 @@
 		<defName>Seg_COTO_Skorpius_Missiles</defName>
 		<label>Disruptor missile launcher</label>
 		<description>The Skorpius can field a prow-mounted launcher for Disruptor missiles, which are servitor-guided explosives designed for anti-armour duties. The missiles can be fired singly or in a full barrage of 6 to ensure that the Omnissiah's enemies are overwhelmed.</description>
-		<turretType>Static</turretType>
+		<turretType>Rotatable</turretType>
 		<gizmoIconTexPath>Things/Projectile/Seg_COTO_DisruptorRocket</gizmoIconTexPath>
 
 		<reloadTimer>30</reloadTimer>
@@ -439,7 +439,7 @@
 		<magazineCapacity>6</magazineCapacity>
 		<chargePerAmmoCount>1</chargePerAmmoCount>
 		 <genericAmmo>False</genericAmmo>
-		 <!--<projectile>Seg_COTO_Skorpius_Missile</projectile>-->
+		 <!--<projectile></projectile>-->
 
 		<autoSnapTargeting>false</autoSnapTargeting>
 		<rotationSpeed>0</rotationSpeed>
@@ -486,7 +486,7 @@
 
 		<ammunition>
 			<thingDefs>
-				<li>ComponentIndustrial</li>
+				<li>Seg_COTO_SkorpiusMissile</li>
 			</thingDefs>
 		</ammunition>
 	</Vehicles.VehicleTurretDef>

@@ -1,1 +1,82 @@
 <Defs>
+<ThingDef Name="Seg_COTO_SkorpiusMissileBase" ParentName="ResourceBase" Abstract="True">
+                        <soundInteract>Metal_Drop</soundInteract>
+                        <soundDrop>Standard_Drop</soundDrop>
+                        <tickerType>Normal</tickerType>
+                        <stackLimit>32</stackLimit>
+                        <techLevel>Industrial</techLevel>
+                        <statBases>
+                        <MaxHitPoints>60</MaxHitPoints>
+                        <MarketValue>55</MarketValue>
+                        <Mass>1.25</Mass>
+                        <Flammability>1.0</Flammability>
+                        <DeteriorationRate>1.5</DeteriorationRate>
+                        </statBases>
+                        <thingCategories>
+                        <li>Manufactured</li>
+                        </thingCategories>
+                        <tradeTags>
+                        <li>Seg_ImperialMissiles</li>
+                        </tradeTags>
+  </ThingDef>
+
+  <ThingDef Name="Seg_COTO_SkorpiusMissileBase_Makeable" ParentName="Seg_COTO_SkorpiusMissileBase" Abstract="True">
+                <recipeMaker>
+                        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+                        <effectWorking>Cook</effectWorking>
+                        <soundWorking>Recipe_Machining</soundWorking>
+                        <workAmount>800</workAmount>
+                        <productCount>8</productCount>
+                        <workSkill>Crafting</workSkill>
+                        <label>make 8x Skorpius missile</label>
+                        <recipeUsers>
+                            <li>Seg_COTO_CraftingTable</li>
+                        </recipeUsers>
+                        <skillRequirements>
+                            <Crafting>8</Crafting>
+                        </skillRequirements>
+                        <displayPriority>100</displayPriority>
+                </recipeMaker>
+  </ThingDef>
+
+ 
+  <ThingDef ParentName="Seg_COTO_SkorpiusMissileBase_Makeable">
+    <defName>Seg_COTO_SkorpiusMissile</defName>
+    <label>Servitor missile</label>
+    <description>theres a dude in this missile, thats pretty cwazy.</description>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+           <texPath>Things/Vehicles/Missiles/Skorp</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Explosive">
+        <explosiveRadius>3.5</explosiveRadius>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveExpandPerStackcount>0.4</explosiveExpandPerStackcount>
+        <startWickHitPointsPercent>0.7</startWickHitPointsPercent>
+        <wickTicks>30~60</wickTicks>
+      </li>
+    </comps>
+    <projectileWhenLoaded>Seg_COTO_Skorpius_Missile</projectileWhenLoaded>
+    <costList>
+      <Steel>25</Steel>
+      <Chemfuel>20</Chemfuel>
+      <Brain>1</Brain>
+    </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costList>
+        <Steel>35</Steel>
+        <Chemfuel>20</Chemfuel>
+		<ComponentIndustrial>1</ComponentIndustrial>
+        <Brain>1</Brain>
+      </costList>
+    </costListForDifficulty>
+    <recipeMaker>
+      <researchPrerequisite>
+        <li>Seg_COTO_MechanisedCohorts</li>
+      </researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  </Defs>
