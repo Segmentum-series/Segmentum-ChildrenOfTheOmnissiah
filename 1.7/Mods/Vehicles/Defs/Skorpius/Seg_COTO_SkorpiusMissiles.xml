@@ -28,7 +28,7 @@
                         <workAmount>800</workAmount>
                         <productCount>8</productCount>
                         <workSkill>Crafting</workSkill>
-                        <label>make 8x Skorpius missile</label>
+                        <label>make 8x disruptor missiles</label>
                         <recipeUsers>
                             <li>Seg_COTO_CraftingTable</li>
                         </recipeUsers>
@@ -42,8 +42,8 @@
  
   <ThingDef ParentName="Seg_COTO_SkorpiusMissileBase_Makeable">
     <defName>Seg_COTO_SkorpiusMissile</defName>
-    <label>Servitor missile</label>
-    <description>theres a dude in this missile, thats pretty cwazy.</description>
+    <label>disruptor missile</label>
+    <description>These servitor-guided missiles are intended to be fired by the Skorpius Disintegrator's disruptor missile launcher. By incorporating both circuitry and human brain tissue for the guidance and detonation systems, the missiles are given a degree of homing and autonomy without relying on the dreaded Abominable Intelligence, which is anathema to the Omnissiah.</description>
     <possessionCount>1</possessionCount>
     <graphicData>
            <texPath>Things/Vehicles/Missiles/Skorp</texPath>
