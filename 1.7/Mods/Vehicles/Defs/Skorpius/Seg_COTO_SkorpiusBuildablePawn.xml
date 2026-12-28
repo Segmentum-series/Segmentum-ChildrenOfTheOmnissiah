@@ -55,8 +55,8 @@
 		<techLevel>Industrial</techLevel>
 		<vehicleType>Land</vehicleType>
 		<statBases>
-			<ArmorRating_Blunt>1.0</ArmorRating_Blunt>
-			<ArmorRating_Sharp>1.21</ArmorRating_Sharp>
+			<ArmorRating_Blunt>1.64</ArmorRating_Blunt>
+			<ArmorRating_Sharp>1.94</ArmorRating_Sharp>
 			<ArmorRating_Heat>1.32</ArmorRating_Heat>
 			<Flammability>0</Flammability>
 			<MarketValue>2200</MarketValue>
@@ -413,7 +413,7 @@
 				<depth>External</depth>
 				<armor>
 					<ArmorRating_Blunt>1.64</ArmorRating_Blunt>
-					<ArmorRating_Sharp>2.84</ArmorRating_Sharp>
+					<ArmorRating_Sharp>1.94</ArmorRating_Sharp>
 				</armor>
 				<hitbox>
 					<side>Front</side>
@@ -425,8 +425,8 @@
 				<health>250</health>
 				<depth>External</depth>
 				<armor>
-					<ArmorRating_Blunt>1.05</ArmorRating_Blunt>
-					<ArmorRating_Sharp>1.84</ArmorRating_Sharp>
+					<ArmorRating_Blunt>1.64</ArmorRating_Blunt>
+					<ArmorRating_Sharp>1.94</ArmorRating_Sharp>
 				</armor>
 				<hitbox>
 					<side>Left</side>
@@ -438,8 +438,8 @@
 				<health>250</health>
 				<depth>External</depth>
 				<armor>
-					<ArmorRating_Blunt>1.05</ArmorRating_Blunt>
-					<ArmorRating_Sharp>1.84</ArmorRating_Sharp>
+					<ArmorRating_Blunt>1.64</ArmorRating_Blunt>
+					<ArmorRating_Sharp>1.94</ArmorRating_Sharp>
 				</armor>
 				<hitbox>
 					<side>Right</side>
@@ -451,8 +451,8 @@
 				<health>220</health>
 				<depth>External</depth>
 				<armor>
-					<ArmorRating_Blunt>0.85</ArmorRating_Blunt>
-					<ArmorRating_Sharp>1.45</ArmorRating_Sharp>
+					<ArmorRating_Blunt>1.64</ArmorRating_Blunt>
+					<ArmorRating_Sharp>1.94</ArmorRating_Sharp>
 				</armor>
 				<hitbox>
 					<side>Back</side>

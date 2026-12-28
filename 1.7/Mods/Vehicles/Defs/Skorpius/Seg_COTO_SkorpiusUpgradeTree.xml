@@ -4,8 +4,8 @@
 		<nodes>
 			<li>
 				<key>TransportBayUpgrade</key>
-				<label>Dunerider</label>
-				<description>The Skorpius Dunerider is the main transport vehicle for the Skitarii legions, able to transport a full squad of 10 Skitarii into the thick of battle at high-speed with its gravskimmer repulsor technology. It can be outfitted with light weaponry to provide combat support and defence.\n\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +625kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Heavy Stubber)</description>
+				<label>Skorpius Dunerider</label>
+				<description>The Skorpius Dunerider is the main transport vehicle for the Skitarii legions, able to transport a full squad of 10 Skitarii into the thick of battle at high-speed with its gravskimmer repulsor technology. It can be outfitted with light weaponry to provide combat support and defence.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +625kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Heavy Stubber)</description>
 				<icon>UI/Seg_COTO_Skorpius_DunestriderIcon</icon>
 				<work>7500</work>
 				<gridCoordinate>(18, 12)</gridCoordinate>
@@ -64,6 +64,10 @@
 								<def>Mass</def>
 								<value>625</value>
 							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>-3.6</value>
+							</li>
 						</vehicleStats>
 					</li>
 					<li Class = "Vehicles.TurretUpgrade">
@@ -94,11 +98,11 @@
 
 			<li>
 				<key>CombatBayUpgrade</key>
-				<label>Disintegrator</label>
-				<description>The Skorpius Disintegrator is a fast battle tank used by the Skitarii legions powered by gravskimmer repulsor technology. It is designed to provide fire support for Skitarii infantry with a full suite of terrifying weaponry from the Dark Age of Technology, from advanced main cannons to missile launchers and machine-spirit-operated cognis stubbers.\n\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +775kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Ferrumite Cannon, Heavy Stubbers)</description>
+				<label>Skorpius Disintegrator</label>
+				<description>The Skorpius Disintegrator is a fast battle tank used by the Skitarii legions powered by gravskimmer repulsor technology. It is designed to provide fire support for Skitarii infantry with a full suite of terrifying weaponry from the Dark Age of Technology, from advanced main cannons to missile launchers and cognis stubbers whose awakened machine spirits guide their aim and operation.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +775kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Ferrumite Cannon, Heavy Stubbers)</description>
 				<icon>UI/Seg_COTO_Skorpius_DisintegratorIcon</icon>
 				<work>7500</work>
-				<gridCoordinate>(12, 12)</gridCoordinate>
+				<gridCoordinate>(24, 12)</gridCoordinate>
 				<drawSize>(75, 75)</drawSize>
 
 				<replaces>
@@ -160,6 +164,10 @@
 							<li>
 								<def>Mass</def>
 								<value>775</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>-3.6</value>
 							</li>
 						</vehicleStats>
 					</li>
@@ -264,11 +272,11 @@
 			</li>
 			<li>
 			<key>SponsonUpgrade</key>
-				<label>sponson mounts</label>
+				<label>Sponson heavy stubbers</label>
 				<description>The addition of sponson mounts to the Skorpius Dunerider allows heavy stubbers to be added on each flank, providing solid anti-infantry firepower.\n\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +180kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Cognis Heavy Stubber)</description>
 				<icon>UI/Seg_COTO_Skorpius_SponsonIcon</icon>
 				<work>7500</work>
-				<gridCoordinate>(18, 18)</gridCoordinate>
+				<gridCoordinate>(12, 12)</gridCoordinate>
 				<drawSize>(75, 75)</drawSize>
 
 				<prerequisiteNodes>
@@ -367,7 +375,7 @@
 				<description>The Belleros energy cannon is a high-energy turret-mounted weapon that fires superheated energy bolts, capable of melting through armoured targets and fortified positions with devastating effect.\n\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Uranium</description>
 				<icon>UI/Seg_COTO_Skorpius_BellerosEnergyCannonIcon</icon>
 				<work>7500</work>
-				<gridCoordinate>(12, 18)</gridCoordinate>
+				<gridCoordinate>(24, 6)</gridCoordinate>
 				<drawSize>(80, 80)</drawSize>
 
 				<prerequisiteNodes>
@@ -409,11 +417,11 @@
 
 			<li>
 				<key>ScopeUpgrade</key>
-				<label>auspex/augur gear</label>
+				<label>Auspex/augur gear</label>
 				<description>A heavy-duty auspex and augur suite to augment the vehicle's capabilities, feeding targeting data to the weapons and allowing the crew to more efficiently gauge surrounding threats.\n\n&lt;color=#40cbde&gt;Shooting accuracy:&lt;/color&gt; +50%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +20kg</description>
 				<icon>UI/Seg_COTO_Skorpius_ScopeIcon</icon>
 				<work>7500</work>
-				<gridCoordinate>(12, 6)</gridCoordinate>
+				<gridCoordinate>(24, 18)</gridCoordinate>
 				<drawSize>(75, 75)</drawSize>
 
 				<prerequisiteNodes>
@@ -466,11 +474,11 @@
 			
 			<li>
 				<key>Bullbar</key>
-				<label>bullbar</label>
-				<description>This bullbar functions as extra protection for the repulsor base of the Skorpius, cushioning against impacts and incoming projectiles aimed at the gravskimmer.\n\n&lt;color=#40cbde&gt;Collision damage:&lt;/color&gt; +15%\n&lt;color=#40cbde&gt;Frontal armour:&lt;/color&gt; +30%\n&lt;color=#40cbde&gt;Frontal sharp and blunt armour:&lt;/color&gt; +25%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +200kg</description>
+				<label>Bullbar</label>
+				<description>This all-around bullbar functions as extra protection for the repulsor base of the Skorpius, cushioning against impacts and incoming projectiles aimed at the gravskimmer.\n\n&lt;color=#40cbde&gt;Collision damage:&lt;/color&gt; +15%\n&lt;color=#40cbde&gt;Sharp and blunt armour:&lt;/color&gt; +15%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +200kg</description>
 				<icon>UI/Seg_COTO_Skorpius_BullbarIcon</icon>
 				<work>7500</work>
-				<gridCoordinate>(18, 6)</gridCoordinate>
+				<gridCoordinate>(18, 18)</gridCoordinate>
 				<drawSize>(75, 75)</drawSize>
 
 			
@@ -510,18 +518,33 @@
 						</statCategories>
 					</li>
 					<li Class="Vehicles.VehicleUpgrade">
-						<health>
-							<li>
-								<key>FrontArmorPlating</key>
-								<value>90</value>
-							</li>
-						</health>
 						<armor>
 							<li>
 								<key>FrontArmorPlating</key>
 								<statModifiers>
-									<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
-									<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+									<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+									<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+								</statModifiers>
+							</li>
+							<li>
+								<key>LeftArmorPlating</key>
+								<statModifiers>
+									<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+									<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+								</statModifiers>
+							</li>
+							<li>
+								<key>RightArmorPlating</key>
+								<statModifiers>
+									<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+									<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+								</statModifiers>
+							</li>
+							<li>
+								<key>RearArmorPlating</key>
+								<statModifiers>
+									<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+									<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
 								</statModifiers>
 							</li>
 						</armor>
@@ -535,11 +558,11 @@
 
 			<li>
 				<key>Rambar</key>
-				<label>rambar</label>
+				<label>Rambar</label>
 				<description>This rambar reinforces the prow of the Skorpius with heavy-duty plasteel beams for bone-breaking impacts when ramming into luckless enemies at speed.\n\n&lt;color=#40cbde&gt;Collision damage:&lt;/color&gt; +200%\n&lt;color=#40cbde&gt;Weight: +350kg</description>
 				<icon>UI/Seg_COTO_Skorpius_BullbarRamIcon</icon>
 				<work>7500</work>
-				<gridCoordinate>(24, 6)</gridCoordinate>
+				<gridCoordinate>(18, 6)</gridCoordinate>
 				<drawSize>(75, 75)</drawSize>
 
 				<prerequisiteNodes>
@@ -590,7 +613,8 @@
 
 			<li>
 				<key>DisruptorMissiles</key>
-				<label>Disruptor missiles</label><description>The Skorpius can field a prow-mounted launcher for Disruptor missiles, which are servitor-guided explosives designed for anti-armour duties. The missiles can be fired singly or in a full barrage of 6 to ensure that the Omnissiah's enemies are overwhelmed.\n\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +240kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Components</description>
+				<label>Disruptor missile launcher</label>
+				<description>The Skorpius can field a prow-mounted launcher for Disruptor missiles, which are servitor-guided explosives designed for anti-armour duties. The missiles can be fired singly or in a full barrage of 6 to ensure that the Omnissiah's enemies are overwhelmed.\n\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +240kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Components</description>
 				<icon>UI/Seg_COTO_Skorpius_DissruptorMissilesIcon</icon>
 				<work>7500</work>
 				<gridCoordinate>(30, 6)</gridCoordinate>
