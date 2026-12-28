@@ -274,7 +274,7 @@
       <li>
         <grains>
           <li Class="AudioGrain_Clip">
-            <clipPath>JetLoop</clipPath>
+            <clipPath>Seg_COTO_GravLoop</clipPath>
           </li>
         </grains>
         <pitchRange>.35~.85</pitchRange>
