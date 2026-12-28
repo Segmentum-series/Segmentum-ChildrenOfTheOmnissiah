@@ -434,7 +434,7 @@
 		<gizmoIconTexPath>Things/Projectile/Seg_COTO_DisruptorRocket</gizmoIconTexPath>
 
 		<reloadTimer>30</reloadTimer>
-		<warmUpTimer>2</warmUpTimer>
+		<warmUpTimer>1</warmUpTimer>
 
 		<magazineCapacity>6</magazineCapacity>
 		<chargePerAmmoCount>1</chargePerAmmoCount>
@@ -448,7 +448,7 @@
 			<li>-0.85</li>
 			<li>0.9</li>
 		</projectileShifting>
-		<minRange>7</minRange>
+		<minRange>1</minRange>
 		<maxRange>40.9</maxRange>
 
 		<recoil>
