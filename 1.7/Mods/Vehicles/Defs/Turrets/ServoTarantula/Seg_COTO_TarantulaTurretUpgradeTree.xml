@@ -1,5 +1,5 @@
 <Defs>
-	<Vehicles.UpgradeTreeDef>
+	<!--<Vehicles.UpgradeTreeDef>
 		<defName>Seg_COTO_TarantulaTurret_UpgradeTree</defName>		 
 		<nodes>
 			<li>
@@ -239,6 +239,6 @@
 				</ingredients>
 			</li>
 		</nodes>
-	</Vehicles.UpgradeTreeDef>
+	</Vehicles.UpgradeTreeDef>-->
 	
 </Defs>

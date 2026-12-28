@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-<!--===== Servo Turret =====-->
+<!--
 	
 	<Vehicles.VehicleDef ParentName="BaseVehiclePawn">
 		<defName>Seg_COTO_ServoTurret</defName>
@@ -16,7 +16,6 @@
 		<fillPercent>1</fillPercent>
 		<buildDef>Seg_COTO_ServoTurret_Blueprint</buildDef>
 		<size>(1, 1)</size>
-		<!-- <vehicleMovementPermissions>DriverNeeded</vehicleMovementPermissions> -->
 		<vehicleCategory>Combat</vehicleCategory>
 		<techLevel>Industrial</techLevel>
 		<vehicleType>Land</vehicleType>
@@ -291,7 +290,7 @@
 		<fillPercent>1</fillPercent>
 		<buildDef>Seg_COTO_Tarantula_Blueprint</buildDef>
 		<size>(2, 2)</size>
-		<!-- <vehicleMovementPermissions>DriverNeeded</vehicleMovementPermissions> -->
+		
 		<vehicleCategory>Combat</vehicleCategory>
 		<techLevel>Industrial</techLevel>
 		<vehicleType>Land</vehicleType>
@@ -551,5 +550,5 @@
 			</li>
 		</comps>
 	</Vehicles.VehicleDef>
-
+-->
 </Defs>

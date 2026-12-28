@@ -43,7 +43,6 @@
 
 				<damageThingsAcrossBeamLine>true</damageThingsAcrossBeamLine>
 				<debugCells>false</debugCells>
-				<!--<endEffecterDef>Seg_Lasgun_HitEffecter</endEffecterDef>-->
 				<groundFleckDef>Seg_Lasgun_HitMote</groundFleckDef>
 				<fleckChancePerTick>0.5</fleckChancePerTick>
 
@@ -96,7 +95,6 @@
 
 				<damageThingsAcrossBeamLine>true</damageThingsAcrossBeamLine>
 				<debugCells>false</debugCells>
-				<!--<endEffecterDef>Seg_Lasgun_HitEffecter</endEffecterDef>-->
 				<groundFleckDef>Seg_Lasgun_HitMote</groundFleckDef>
 				<fleckChancePerTick>0.5</fleckChancePerTick>
 
@@ -198,7 +196,7 @@
 
 	
 
-	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+	<!--<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>Seg_COTO_TwinLascannon_Turret</defName>
 		<label> annihilator twin linked lascannons</label>
 		<description>Twin lascannon weapons mounted in the turret, designed to destroy heavily armored vehicles and fortified positions with precise, high-energy shots.</description>
@@ -552,6 +550,6 @@
 				<li>Steel</li>
 			</thingDefs>
 		</ammunition>
-	</Vehicles.VehicleTurretDef>
+	</Vehicles.VehicleTurretDef>-->
 
 </Defs>

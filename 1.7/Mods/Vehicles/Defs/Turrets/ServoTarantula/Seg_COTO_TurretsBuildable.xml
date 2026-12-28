@@ -2,7 +2,7 @@
 <Defs>
 	<!--===== Leman Russ =====-->
 
-	<Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+	<!--<Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
 		<defName>Seg_COTO_ServoTurret_Blueprint</defName>
 		<label>servo turret</label>
 		<description>A light turret platform designed for close support of infantry. Can be outfitted with a variety of weapons. \n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; SERVITOR-PILOTED\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
@@ -31,11 +31,11 @@
 		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
 		<thingToSpawn>Seg_COTO_ServoTurret</thingToSpawn>
 		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
-	</Vehicles.VehicleBuildDef>
+	</Vehicles.VehicleBuildDef>-->
 
 	<!--===== Tarantula =====-->
 
-	<Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+	<!--<Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
 		<defName>Seg_COTO_Tarantula_Blueprint</defName>
 		<label>Tarantula turret</label>
 		<description>A heavily armoured turret platform designed for defensive purposes. While mobile, it is not designed for high-speed travel and is primarily used for stationary defence. Can be outfitted with a variety of weapons. \n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; SERVITOR-PILOTED\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
@@ -64,5 +64,5 @@
 		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
 		<thingToSpawn>Seg_COTO_TarantulaTurret</thingToSpawn>
 		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
-	</Vehicles.VehicleBuildDef>
+	</Vehicles.VehicleBuildDef>-->
 </Defs>
