@@ -43,6 +43,7 @@
 				<accuracyShort>0.68</accuracyShort>
 				<accuracyMedium>0.63</accuracyMedium>
 				<accuracyLong>0.45</accuracyLong>
+				<spreadRadius>2</spreadRadius>
 				<label>Burst</label>
 				<texPath>UI/Gizmos/FireRate_Burst</texPath>
 			</li>
@@ -54,6 +55,7 @@
 				<accuracyShort>0.58</accuracyShort>
 				<accuracyMedium>0.53</accuracyMedium>
 				<accuracyLong>0.35</accuracyLong>
+				<spreadRadius>3</spreadRadius>
 				<label>Auto</label>
 				<texPath>UI/Gizmos/FireRate_Auto</texPath>
 			</li>
@@ -116,6 +118,7 @@
 				<accuracyShort>0.58</accuracyShort>
 				<accuracyMedium>0.52</accuracyMedium>
 				<accuracyLong>0.32</accuracyLong>
+				<spreadRadius>4</spreadRadius>
 				<label>Burst</label>
 				<texPath>UI/Gizmos/FireRate_Burst</texPath>
 			</li>
@@ -128,6 +131,7 @@
 				<accuracyMedium>0.42</accuracyMedium>
 				<accuracyLong>0.26</accuracyLong>
 				<label>Auto</label>
+				<spreadRadius>6</spreadRadius>
 				<texPath>UI/Gizmos/FireRate_Auto</texPath>
 			</li>
 		</fireModes>
@@ -189,6 +193,7 @@
 				<accuracyShort>0.58</accuracyShort>
 				<accuracyMedium>0.52</accuracyMedium>
 				<accuracyLong>0.32</accuracyLong>
+				<spreadRadius>4</spreadRadius>
 				<label>Burst</label>
 				<texPath>UI/Gizmos/FireRate_Burst</texPath>
 			</li>
@@ -201,6 +206,7 @@
 				<accuracyMedium>0.42</accuracyMedium>
 				<accuracyLong>0.26</accuracyLong>
 				<label>Auto</label>
+				<spreadRadius>6</spreadRadius>
 				<texPath>UI/Gizmos/FireRate_Auto</texPath>
 			</li>
 		</fireModes>
@@ -432,8 +438,8 @@
 
 		<magazineCapacity>6</magazineCapacity>
 		<chargePerAmmoCount>1</chargePerAmmoCount>
-		 <genericAmmo>true</genericAmmo>
-		 <projectile>Seg_COTO_Skorpius_Missile</projectile>
+		 <genericAmmo>False</genericAmmo>
+		 <!--<projectile>Seg_COTO_Skorpius_Missile</projectile>-->
 
 		<autoSnapTargeting>false</autoSnapTargeting>
 		<rotationSpeed>0</rotationSpeed>
