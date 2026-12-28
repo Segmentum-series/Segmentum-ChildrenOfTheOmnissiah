@@ -99,7 +99,7 @@
 			<li>
 				<key>CombatBayUpgrade</key>
 				<label>Skorpius Disintegrator</label>
-				<description>The Skorpius Disintegrator is a fast battle tank used by the Skitarii legions powered by gravskimmer repulsor technology. It is designed to provide fire support for Skitarii infantry with a full suite of terrifying weaponry from the Dark Age of Technology, from advanced main cannons to missile launchers and cognis stubbers whose awakened machine spirits guide their aim and operation.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +775kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Ferrumite Cannon, Heavy Stubbers)</description>
+				<description>The Skorpius Disintegrator is a fast battle tank used by the Skitarii legions powered by gravskimmer repulsor technology. It is designed to provide fire support for Skitarii infantry with a full suite of terrifying weaponry from the Dark Age of Technology, from advanced main cannons to missile launchers and cognis stubbers whose awakened machine spirits guide their aim and operation.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Passenger capacity:&lt;/color&gt; -8\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +775kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Ferrumite Cannon, Heavy Stubbers)</description>
 				<icon>UI/Seg_COTO_Skorpius_DisintegratorIcon</icon>
 				<work>7500</work>
 				<gridCoordinate>(24, 12)</gridCoordinate>
@@ -614,7 +614,7 @@
 			<li>
 				<key>DisruptorMissiles</key>
 				<label>Disruptor missile launcher</label>
-				<description>The Skorpius can field a prow-mounted launcher for Disruptor missiles, which are servitor-guided explosives designed for anti-armour duties. The missiles can be fired singly or in a full barrage of 6 to ensure that the Omnissiah's enemies are overwhelmed.\n\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +240kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Components</description>
+				<description>The Skorpius can field a prow-mounted launcher for Disruptor missiles, which are servitor-guided explosives designed for anti-armour duties. The missiles can be fired singly or in a full barrage of 6 to ensure that the Omnissiah's enemies are overwhelmed.\n\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +240kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Servitor Missiles</description>
 				<icon>UI/Seg_COTO_Skorpius_DissruptorMissilesIcon</icon>
 				<work>7500</work>
 				<gridCoordinate>(30, 6)</gridCoordinate>
