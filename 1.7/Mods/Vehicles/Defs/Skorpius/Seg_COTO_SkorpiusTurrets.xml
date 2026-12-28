@@ -10,7 +10,7 @@
 		<reloadTimer>4.0</reloadTimer>
 		<warmUpTimer>1.5</warmUpTimer>
 		<magazineCapacity>600</magazineCapacity>
-		<chargePerAmmoCount>1</chargePerAmmoCount>
+		<chargePerAmmoCount>.0125</chargePerAmmoCount>
 		<genericAmmo>true</genericAmmo>
 		<empDisables>true</empDisables>
 
@@ -32,7 +32,7 @@
 				<accuracyShort>0.90</accuracyShort>
 				<accuracyMedium>0.80</accuracyMedium>
 				<accuracyLong>0.70</accuracyLong>
-				<label>Single</label>
+				<label>Double</label>
 				<texPath>UI/Gizmos/FireRate_Single</texPath>
 			</li>
 			<li>
@@ -83,7 +83,7 @@
 		<reloadTimer>4.0</reloadTimer>
 		<warmUpTimer>2.0</warmUpTimer>
 		<magazineCapacity>300</magazineCapacity>
-		<chargePerAmmoCount>1</chargePerAmmoCount>
+		<chargePerAmmoCount>.0125</chargePerAmmoCount>
 		<genericAmmo>true</genericAmmo>
 		<empDisables>true</empDisables>
 
@@ -156,7 +156,7 @@
 		<reloadTimer>4.0</reloadTimer>
 		<warmUpTimer>2.0</warmUpTimer>
 		<magazineCapacity>300</magazineCapacity>
-		<chargePerAmmoCount>1</chargePerAmmoCount>
+		<chargePerAmmoCount>.0125</chargePerAmmoCount>
 		<genericAmmo>true</genericAmmo>
 		<empDisables>true</empDisables>
 
@@ -381,7 +381,7 @@
 
 		<ammunition>
 			<thingDefs>
-				<li>ComponentIndustrial</li>
+				<li>Uranium</li>
 			</thingDefs>
 		</ammunition>
 	</Vehicles.VehicleTurretDef>

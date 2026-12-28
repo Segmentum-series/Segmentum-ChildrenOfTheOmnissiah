@@ -62,8 +62,8 @@
 			<MarketValue>2200</MarketValue>
 		</statBases>
 		<vehicleStats>
-			<Mass>525</Mass>
-			<MoveSpeed>18</MoveSpeed> <!-- this is fairly high yeah, the covering of the vehicle with armor will reduce this severly. i want to make unarmored viable-->
+			<Mass>1025</Mass>
+			<MoveSpeed>18</MoveSpeed> <!-- this is fairly high yeah, the covering of the vehicle with armor will reduce this severely. i want to make unarmored viable-->
 			<CargoCapacity>1000</CargoCapacity>
 			<RepairRate>0.45</RepairRate>
 			<AccelerationRate MayRequire="OskarPotocki.VanillaVehiclesExpanded">0.2</AccelerationRate>
@@ -91,11 +91,11 @@
 			<customBiomeCosts>
 				<li>
 					<key>Ocean</key>
-					<value>0.3</value>
+					<value>0.5</value>
 				</li>
 				<li>
 					<key>Lake</key>
-					<value>0.3</value>
+					<value>0.5</value>
 				</li>
 			</customBiomeCosts>
 			<roles>
@@ -141,7 +141,7 @@
 					<label>Passenger 2</label>
 					<slots>1</slots>
 					<turretIds>
-								<li>sideSponsondelta</li>
+						<li>sideSponsondelta</li>
 					</turretIds>
 						<handlingTypes>Turret</handlingTypes>
 					<pawnRenderer>
@@ -306,7 +306,7 @@
 		<components>
 			<li>
 				<key>Engine</key>
-				<label>Engine</label>
+				<label>engine</label>
 				<health>150</health>
 				<priorityStatEfficiency>true</priorityStatEfficiency>
 				<depth>Internal</depth>
@@ -329,7 +329,7 @@
 			</li>
 			<li>
 				<key>AmmoRack</key>
-				<label>Ammo Rack</label>
+				<label>ammunition storage</label>
 				<health>50</health>
 				<depth>Internal</depth>
 				<reactors>
@@ -409,7 +409,7 @@
 			<li>
 				<key>FrontArmorPlating</key>
 				<label>front armour plating</label>
-				<health>220</health>
+				<health>300</health>
 				<depth>External</depth>
 				<armor>
 					<ArmorRating_Blunt>1.64</ArmorRating_Blunt>
@@ -422,7 +422,7 @@
 			<li>
 				<key>LeftArmorPlating</key>
 				<label>left armour plating</label>
-				<health>210</health>
+				<health>250</health>
 				<depth>External</depth>
 				<armor>
 					<ArmorRating_Blunt>1.05</ArmorRating_Blunt>
@@ -435,7 +435,7 @@
 			<li>
 				<key>RightArmorPlating</key>
 				<label>right armour plating</label>
-				<health>210</health>
+				<health>250</health>
 				<depth>External</depth>
 				<armor>
 					<ArmorRating_Blunt>1.05</ArmorRating_Blunt>
@@ -448,7 +448,7 @@
 			<li>
 				<key>BackArmorPlating</key>
 				<label>rear armour plating</label>
-				<health>200</health>
+				<health>220</health>
 				<depth>External</depth>
 				<armor>
 					<ArmorRating_Blunt>0.85</ArmorRating_Blunt>
