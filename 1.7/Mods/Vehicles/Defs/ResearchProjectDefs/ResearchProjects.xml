@@ -19,6 +19,7 @@
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
 		<requiredResearchFacilities>
 			<li>MultiAnalyzer</li>
+			 <li MayRequire="Phonicmas.CodexRimperialis.Grimworld">BEWH_Cogitator</li>
 		</requiredResearchFacilities>
 		<tab>Seg_SegmentumTab</tab>
 	</ResearchProjectDef>
