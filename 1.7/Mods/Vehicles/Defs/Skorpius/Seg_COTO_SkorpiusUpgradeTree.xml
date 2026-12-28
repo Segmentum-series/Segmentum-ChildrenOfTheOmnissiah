@@ -88,6 +88,26 @@
 							</li>
 						</turrets>
 					</li>
+					<li Class = "Vehicles.VehicleUpgrade">
+						<health>
+							<li>
+								<key>FrontArmorPlating</key>
+								<value>250</value>
+							</li>
+							<li>
+								<key>LeftArmorPlating</key>
+								<value>170</value>
+							</li>
+							<li>
+								<key>RightArmorPlating</key>
+								<value>170</value>
+							</li>
+							<li>
+								<key>Roof</key>
+								<value>50</value>
+							</li>
+						</health>
+					</li>
 				</upgrades>
 				<ingredients>
 					<Plasteel>80</Plasteel>
@@ -261,6 +281,24 @@
 							<remove>true</remove>
 						</li>
 						</roles>
+						<health>
+							<li>
+								<key>FrontArmorPlating</key>
+								<value>300</value>
+							</li>
+							<li>
+								<key>LeftArmorPlating</key>
+								<value>170</value>
+							</li>
+							<li>
+								<key>RightArmorPlating</key>
+								<value>170</value>
+							</li>
+							<li>
+								<key>Roof</key>
+								<value>150</value>
+							</li>
+						</health>
 					</li>
 				</upgrades>
 				<ingredients>

@@ -425,7 +425,7 @@
 			<li>
 				<key>FrontArmorPlating</key>
 				<label>front armour plating</label>
-				<health>300</health>
+				<health>50</health>
 				<depth>External</depth>
 				<armor>
 					<ArmorRating_Blunt>1.64</ArmorRating_Blunt>
@@ -438,7 +438,7 @@
 			<li>
 				<key>LeftArmorPlating</key>
 				<label>left armour plating</label>
-				<health>250</health>
+				<health>50</health>
 				<depth>External</depth>
 				<armor>
 					<ArmorRating_Blunt>1.64</ArmorRating_Blunt>
@@ -451,7 +451,7 @@
 			<li>
 				<key>RightArmorPlating</key>
 				<label>right armour plating</label>
-				<health>250</health>
+				<health>50</health>
 				<depth>External</depth>
 				<armor>
 					<ArmorRating_Blunt>1.64</ArmorRating_Blunt>
@@ -473,6 +473,17 @@
 				<hitbox>
 					<side>Back</side>
 				</hitbox>
+			</li>
+			<li>
+				<key>Roof</key>
+				<label>upper armour plating</label>
+				<health>20</health>
+				<depth>External</depth>
+				<armor>
+					<ArmorRating_Blunt>0.94</ArmorRating_Blunt>
+					<ArmorRating_Sharp>1.66</ArmorRating_Sharp>
+				</armor>
+				<hitWeight>10</hitWeight>
 			</li>
 			<li>
 				<key>FuelTank</key>
