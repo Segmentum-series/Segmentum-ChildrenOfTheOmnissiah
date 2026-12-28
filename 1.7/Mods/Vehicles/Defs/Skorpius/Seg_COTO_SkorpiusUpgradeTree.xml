@@ -671,7 +671,7 @@
 								<drawLayer>0</drawLayer>
 								<gizmoLabel>Disruptor missiles</gizmoLabel>
 								<angleRestricted>(300,60)</angleRestricted>
-								<aimPieOffset>(0, 0)</aimPieOffset>
+								<aimPieOffset>(0, 2.5)</aimPieOffset>
 								<key>MissleBay</key>
 							</li>
 						</turrets>
