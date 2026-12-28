@@ -264,5 +264,24 @@
           </li>
         </subSounds>
 	</SoundDef>
-
+	<SoundDef>
+    <sustain>true</sustain>
+    <defName>seg_HoverSound</defName>  
+    <context>MapOnly</context>  
+    <maxSimultaneous>1</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>   
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>JetLoop</clipPath>
+          </li>
+        </grains>
+        <pitchRange>.35~.85</pitchRange>
+        <volumeRange>5~15</volumeRange>
+        <sustainAttack>2.5</sustainAttack>      
+        <sustainRelease>2.5</sustainRelease>
+      </li>
+    </subSounds>
+  </SoundDef>
 </Defs>

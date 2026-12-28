@@ -71,8 +71,24 @@
 		
 		<soundSustainersOnEvent>
 			<li>
+				<start>AerialVehicleLaunch</start>
+				<stop>AerialVehicleLeftMap</stop>
+				<value>seg_HoverSound</value>
+			</li>
+			<li>
+				<start>AerialVehicleLanding</start>
+				<stop>Spawned</stop>
+				<value>seg_HoverSound</value>
+			</li>
+			<li>
+				<start>AerialVehicleCrashLanding</start>
+				<stop>Spawned</stop>
+				<value>seg_HoverSound</value>
+			</li>
+			<li>
 				<start>IgnitionOn</start>
 				<stop>IgnitionOff</stop>
+				<value>seg_HoverSound</value>
 			</li>
 		</soundSustainersOnEvent>
 		
