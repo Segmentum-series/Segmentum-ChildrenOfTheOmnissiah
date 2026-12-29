@@ -3,120 +3,6 @@
 		<defName>Seg_COTO_Skorpius_UpgradeTree</defName>		 
 		<nodes>
 			<li>
-				<key>TransportBayUpgrade</key>
-				<label>Skorpius Dunerider</label>
-				<description>The Skorpius Dunerider is the main transport vehicle for the Skitarii legions, able to transport a full squad of 10 Skitarii into the thick of battle at high speed with its gravskimmer repulsor technology. It can be outfitted with light weaponry to provide combat support and defence.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +625kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Heavy Stubber)</description>
-				<icon>UI/Seg_COTO_Skorpius_DunestriderIcon</icon>
-				<work>7500</work>
-				<gridCoordinate>(18, 12)</gridCoordinate>
-				<drawSize>(75, 75)</drawSize>
-
-				<replaces>
-					<li>CombatBayUpgrade</li>
-				</replaces>
-				<graphicOverlays><!-- (x,z,y)-->
-					<li>
-						<graphicData>
-							<texPath>Things/Vehicles/Skorpius/TransportBay/Seg_COTO_Skorpius_TransportBay_A_FirstLayer</texPath>
-							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
-							<drawOffset>(0,0,0)</drawOffset>
-							<drawSize>(7, 10.5)</drawSize>
-							<layer>100</layer>
-							<shaderType>CutoutComplexPattern</shaderType>
-						</graphicData>
-					</li>
-					<li>
-						<graphicData>
-							<texPath>Things/Vehicles/Skorpius/TransportBay/Seg_COTO_Skorpius_TransportBay_B_FirstLayer</texPath>
-							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
-							<drawOffset>(0,0,0)</drawOffset>
-							<drawSize>(7, 10.5)</drawSize>
-							<layer>100</layer>
-							<shaderType>CutoutComplexPattern</shaderType>
-						</graphicData>
-					</li>
-					<li>
-						<graphicData>
-							<texPath>Things/Vehicles/Skorpius/TransportBay/Seg_COTO_Skorpius_TransportBay_A_SecondLayer</texPath>
-							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
-							<drawOffset>(0,0,0)</drawOffset>
-							<drawSize>(7, 10.5)</drawSize>
-							<layer>1</layer>
-							<shaderType>CutoutComplexPattern</shaderType>
-						</graphicData>
-					</li>
-					<li>
-						<graphicData>
-							<texPath>Things/Vehicles/Skorpius/TransportBay/Seg_COTO_Skorpius_TransportBay_B_SecondLayer</texPath>
-							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
-							<drawOffset>(0,0,0)</drawOffset>
-							<drawSize>(7, 10.5)</drawSize>
-							<layer>1</layer>
-							<shaderType>CutoutComplexPattern</shaderType>
-						</graphicData>
-					</li>
-				</graphicOverlays>
-
-				<upgrades>
-					<li Class = "Vehicles.StatUpgrade">
-						<vehicleStats>
-							<li>
-								<def>Mass</def>
-								<value>625</value>
-							</li>
-							<li>
-								<def>MoveSpeed</def>
-								<value>-3.6</value>
-							</li>
-						</vehicleStats>
-					</li>
-					<li Class = "Vehicles.TurretUpgrade">
-						<turrets>
-							<li>
-								<turretDef>Seg_COTO_CognisHeavyStubber_Turret</turretDef>
-								<renderProperties>
-										<north>(2,-1)</north>
-										<south>(-2,2.4)</south>
-										<west>(1.2, 2.4)</west>
-										<east>(-1.2, -.25)</east>
-								</renderProperties>
-								<drawLayer>120</drawLayer>
-								<gizmoLabel>cognis heavy stubber</gizmoLabel>
-								<angleRestricted/>
-								<aimPieOffset>(0, .4)</aimPieOffset>
-								<key>mainTurret</key>
-							</li>
-						</turrets>
-					</li>
-					<li Class = "Vehicles.VehicleUpgrade">
-						<health>
-							<li>
-								<key>FrontArmorPlating</key>
-								<value>250</value>
-							</li>
-							<li>
-								<key>LeftArmorPlating</key>
-								<value>170</value>
-							</li>
-							<li>
-								<key>RightArmorPlating</key>
-								<value>170</value>
-							</li>
-							<li>
-								<key>Roof</key>
-								<value>50</value>
-							</li>
-						</health>
-					</li>
-				</upgrades>
-				<ingredients>
-					<Plasteel>80</Plasteel>
-					<Seg_Ceramite>20</Seg_Ceramite>
-					<ComponentIndustrial>4</ComponentIndustrial>
-				</ingredients>
-			</li>
-
-			<li>
 				<key>CombatBayUpgrade</key>
 				<label>Skorpius Disintegrator</label>
 				<description>The Skorpius Disintegrator is a fast battle tank powered by gravskimmer repulsor technology. It is designed to provide fire support for Skitarii infantry with a full suite of terrifying weaponry from the Dark Age of Technology, from advanced main cannons to missile launchers and cognis stubbers guided by awakened machine spirits.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Passenger capacity:&lt;/color&gt; -8\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +775kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Ferrumite Cannon, Heavy Stubbers)</description>
@@ -193,6 +79,7 @@
 					</li>
 					<li Class = "Vehicles.TurretUpgrade">
 						<turrets>
+						
 						<!-- Ferrumite Cannon -->
 							<li>
 								<turretDef>Seg_COTO_Skorpius_FerrumiteCannon_Turret</turretDef>
@@ -200,7 +87,7 @@
 									<east>(0.25, 1.25)</east>
 									<south>(0, .5 )</south>
 									<north>(0,1)</north>
-									<!--<west>(.5, .25)</west>-->
+									<west>(-.25, 1.25)</west>
 								</renderProperties>
 								<drawLayer>120</drawLayer>
 								<gizmoLabel>Ferrumite cannon</gizmoLabel>
@@ -421,7 +308,11 @@
 				</prerequisiteNodes>
 			
 				<upgrades>
+				
 					<li Class="Vehicles.TurretUpgrade">
+					<removeTurrets>
+							<li>mainTurret</li>
+						</removeTurrets>
 						<turrets>
 							<li>
 								<turretDef>Seg_COTO_Skorpius_BellerosEnergyCannon</turretDef>
@@ -430,7 +321,7 @@
 									<east>(0.25, 1.25)</east>
 									<south>(0, .5 )</south>
 									<north>(0,1)</north>
-									<!--<west>(.5, .25)</west>-->
+										<west>(-.25, 1.25)</west>
 								
 								</renderProperties>
 								<drawLayer>120</drawLayer>
@@ -440,9 +331,7 @@
 								<key>mainTurret</key>
 							</li>
 						</turrets>
-						<removeTurrets>
-							<li>mainTurret</li>
-						</removeTurrets>
+						
 					</li>
 				</upgrades>
 				<ingredients>
@@ -721,6 +610,121 @@
 				 <Plasteel>20</Plasteel>
 				 <ComponentIndustrial>4</ComponentIndustrial>
 				 <ComponentSpacer>1</ComponentSpacer>
+				</ingredients>
+			</li>
+
+
+			<li>
+				<key>TransportBayUpgrade</key>
+				<label>Skorpius Dunerider</label>
+				<description>The Skorpius Dunerider is the main transport vehicle for the Skitarii legions, able to transport a full squad of 10 Skitarii into the thick of battle at high speed with its gravskimmer repulsor technology. It can be outfitted with light weaponry to provide combat support and defence.\n\n&lt;color=#40cbde&gt;Movement speed:&lt;/color&gt; -20%\n&lt;color=#40cbde&gt;Weight:&lt;/color&gt; +625kg\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Steel (Heavy Stubber)</description>
+				<icon>UI/Seg_COTO_Skorpius_DunestriderIcon</icon>
+				<work>7500</work>
+				<gridCoordinate>(18, 12)</gridCoordinate>
+				<drawSize>(75, 75)</drawSize>
+
+				<replaces>
+					<li>CombatBayUpgrade</li>
+				</replaces>
+				<graphicOverlays><!-- (x,z,y)-->
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/Skorpius/TransportBay/Seg_COTO_Skorpius_TransportBay_A_FirstLayer</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(7, 10.5)</drawSize>
+							<layer>100</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/Skorpius/TransportBay/Seg_COTO_Skorpius_TransportBay_B_FirstLayer</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(7, 10.5)</drawSize>
+							<layer>100</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/Skorpius/TransportBay/Seg_COTO_Skorpius_TransportBay_A_SecondLayer</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(7, 10.5)</drawSize>
+							<layer>1</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/Skorpius/TransportBay/Seg_COTO_Skorpius_TransportBay_B_SecondLayer</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(7, 10.5)</drawSize>
+							<layer>1</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+				</graphicOverlays>
+
+				<upgrades>
+					<li Class = "Vehicles.StatUpgrade">
+						<vehicleStats>
+							<li>
+								<def>Mass</def>
+								<value>625</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>-3.6</value>
+							</li>
+						</vehicleStats>
+					</li>
+					<li Class = "Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>Seg_COTO_CognisHeavyStubber_Turret</turretDef>
+								<renderProperties>
+										<north>(2,-1)</north>
+										<south>(-2,2.4)</south>
+										<west>(1.2, 2.4)</west>
+										<east>(-1.2, -.25)</east>
+								</renderProperties>
+								<drawLayer>120</drawLayer>
+								<gizmoLabel>cognis heavy stubber</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0, .4)</aimPieOffset>
+								<key>mainStubber</key>
+							</li>
+						</turrets>
+					</li>
+					<li Class = "Vehicles.VehicleUpgrade">
+						<health>
+							<li>
+								<key>FrontArmorPlating</key>
+								<value>250</value>
+							</li>
+							<li>
+								<key>LeftArmorPlating</key>
+								<value>170</value>
+							</li>
+							<li>
+								<key>RightArmorPlating</key>
+								<value>170</value>
+							</li>
+							<li>
+								<key>Roof</key>
+								<value>50</value>
+							</li>
+						</health>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Plasteel>80</Plasteel>
+					<Seg_Ceramite>20</Seg_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
 				</ingredients>
 			</li>
 
