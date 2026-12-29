@@ -5,7 +5,7 @@
 	<Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
 		<defName>Seg_COTO_Skorpius_Blueprint</defName>
 		<label>Skorpius</label>
-		<description>The Skorpius is a repulsor vehicle used by the Skitarii forces of the Adeptus Mechanicus. Depending on configuration, it can serve as an armoured transport or a fast battle tank mounting a variety of deadly weaponry.\n\nThe principles behind the Skorpius' gravskimmer tech are poorly understood, dating back to the Great Crusade and possibly even the Dark Age of Technology, before the Omnissiah's light shone on Mars and the rest of the galaxy. In spite of this, the Adeptus Mechanicus knows a work of the Machine God when it sees it, and the Skorpius has proven invaluable across countless battlefields since its adoption by the Tech Guards in waging war for humanity and knowledge.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Passengers x10\n(Cognis weapons can operate without crew)\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
+		<description>The Skorpius is a repulsor vehicle used by the Skitarii forces of the Adeptus Mechanicus. Depending on configuration, it can serve as an armoured transport or a fast battle tank mounting a variety of deadly weaponry.\n\nThe principles behind the Skorpius' gravskimmer tech are poorly understood, dating back to the Great Crusade and possibly even the Dark Age of Technology, before the Omnissiah's light shone on Mars and the rest of the galaxy. In spite of this, the Adeptus Mechanicus knows a work of the Machine God when it sees it, and the Skorpius has proven invaluable across countless battlefields since its adoption by the Tech Guards in waging war for humanity and knowledge.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Passengers x10\n(Cognis weapons can operate without crew)\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium\n&lt;color=#bb8f04&gt;Movement:&lt;/color&gt; Can cross water tiles on world map at reduced efficiency.</description>
 		<designationCategory>VF_Vehicles</designationCategory>
 		<graphicData>
 			<texPath>Things/Vehicles/Skorpius/Seg_COTO_Skorpius_Main</texPath>
@@ -37,7 +37,7 @@
 <Vehicles.VehicleDef ParentName="BaseVehiclePawn">
 		<defName>Seg_COTO_Skorpius</defName>
 		<label>Skorpius</label>
-		<description>The Skorpius is a repulsor vehicle used by the Skitarii forces of the Adeptus Mechanicus. Depending on configuration, it can serve as an armoured transport or a fast battle tank mounting a variety of deadly weaponry.\n\nThe principles behind the Skorpius' gravskimmer tech are poorly understood, dating back to the Great Crusade and possibly even the Dark Age of Technology, before the Omnissiah's light shone on Mars and the rest of the galaxy. In spite of this, the Adeptus Mechanicus knows a work of the Machine God when it sees it, and the Skorpius has proven invaluable across countless battlefields since its adoption by the Tech Guards in waging war for humanity and knowledge.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Passengers x10\n(Cognis weapons can operate without crew)\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
+		<description>The Skorpius is a repulsor vehicle used by the Skitarii forces of the Adeptus Mechanicus. Depending on configuration, it can serve as an armoured transport or a fast battle tank mounting a variety of deadly weaponry.\n\nThe principles behind the Skorpius' gravskimmer tech are poorly understood, dating back to the Great Crusade and possibly even the Dark Age of Technology, before the Omnissiah's light shone on Mars and the rest of the galaxy. In spite of this, the Adeptus Mechanicus knows a work of the Machine God when it sees it, and the Skorpius has proven invaluable across countless battlefields since its adoption by the Tech Guards in waging war for humanity and knowledge.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Passengers x10\n(Cognis weapons can operate without crew)\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium\n&lt;color=#bb8f04&gt;Movement:&lt;/color&gt; Can cross water tiles on world map at reduced efficiency.</description>
 		<graphicData>
 			<texPath>Things/Vehicles/Skorpius/Seg_COTO_Skorpius_Main</texPath>
 			<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
@@ -527,7 +527,7 @@
 			<li Class="Vehicles.CompProperties_FueledTravel">
 				<fuelType>Uranium</fuelType>
 				<leakDef>Filth_Fuel</leakDef>
-				<fuelConsumptionRate>18</fuelConsumptionRate>
+				<fuelConsumptionRate>10</fuelConsumptionRate>
 				<fuelConsumptionWorldMultiplier>0.65</fuelConsumptionWorldMultiplier>
 				<fuelCapacity>150</fuelCapacity>
 			</li>
