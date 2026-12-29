@@ -71,24 +71,9 @@
 		
 		<soundSustainersOnEvent>
 			<li>
-				<start>AerialVehicleLaunch</start>
-				<stop>AerialVehicleLeftMap</stop>
-				<value>seg_HoverSound</value>
-			</li>
-			<li>
-				<start>AerialVehicleLanding</start>
-				<stop>Spawned</stop>
-				<value>seg_HoverSound</value>
-			</li>
-			<li>
-				<start>AerialVehicleCrashLanding</start>
-				<stop>Spawned</stop>
-				<value>seg_HoverSound</value>
-			</li>
-			<li>
 				<start>IgnitionOn</start>
 				<stop>IgnitionOff</stop>
-				<value>seg_HoverSound</value>
+				<value>Seg_COTO_GravLoopSustained</value>
 			</li>
 		</soundSustainersOnEvent>
 		
@@ -535,6 +520,16 @@
 				<turrets>
 				</turrets>
 			</li>
+
+			    <li Class="seg.CompProperties_VehicleHover">
+                <hoverHeight>0.15</hoverHeight>
+                <hoverFloor>0.05</hoverFloor>
+                <hoverSpeed>0.4</hoverSpeed>
+                <requireEngineOn>true</requireEngineOn>
+                <shadowTransparency>1</shadowTransparency>
+                <shadowSizeFactor>.75</shadowSizeFactor>
+                <shadowOffset>(0, -.5)</shadowOffset>
+            </li>
 		</comps>
 	</Vehicles.VehicleDef>
 
